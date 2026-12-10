@@ -4,6 +4,6 @@
 
 - Адреса: Луцьк, вул. Мамсурова, 49
 - Телефон: +380 68 138 6880
-- Сайт: https://icestormss.github.io/avtoservis-01-avtocentr-plus/
+- Сайт: https://icestormss.github.io/avtoservis-avtocentr-plus/
 
 Один файл `index.html` + два фото в `img/`. Ніяких збірок і залежностей.
